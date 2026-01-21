@@ -1,26 +1,388 @@
 @import "tailwindcss";
 
+* {
+  padding: 0;
+  box-sizing: border-box;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  background-color: #181a18;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Lato", sans-serif;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  background-color: #181a1c;
+  justify-content: space-between;
+  padding: 25px 80px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+}
+
+.nav-left a {
+  color: #ffffff;
+  text-decoration: none;
+  line-height: 140%;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hero {
+  background-image: url(/content.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: contain;
+}
+
+.hero-content {
+  text-align: left;
+  color: #ffffff;
+  padding: 274px 80px 80px 80px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0;
+  line-height: 120%;
+}
+
+.hero-content p {
+  width: 60%;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  line-height: 140%;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 5%;
+}
+
+.secondary img {
+  width: 18px;
+  height: 18px;
+  margin-right: 4px;
+  top: 2px;
+  position: relative;
+}
+
+.button {
+  border-radius: 48px;
+  padding: 0.6rem 1.5rem;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background-color: #0f1e93;
+}
+
+.secondary {
+  background-color: #22282a;
+}
+
+.disabled {
+  color: #c1c2c4;
+  border: 1px solid #c1c2c4;
+  cursor: not-allowed;
+  background-color: transparent;
+  border-radius: 50%;
+  padding: 10px 8px;
+}
+
+.sound {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.4em;
+  border-radius: 50%;
+}
+
+.hero2 {
+  padding: 2.5rem 2.5rem;
+  background-color: #181a1c;
+}
+
+.hero2 h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 40px 0;
+}
+
+.film-row {
+  display: flex;
+  gap: 10px;
+}
+
+.film-card img {
+  max-width: none;
+}
+
+span {
+  display: flex;
+  align-items: center;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 10px;
+  position: relative;
+  color: #ffffff;
+  bottom: 20%;
+}
+
+.hero3 {
+  width: 100%;
+  padding: 2.5rem 1.5rem;
+  background-color: #181a1c;
+}
+
+.movie-today {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.hero3 h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 40px 0;
+}
+
+.hero4 {
+  padding: 2.5rem 1.5rem;
+  background-color: #181a1c;
+}
+
+.Film-trending {
+  display: flex;
+  gap: 10px;
+}
+
+.hero4 h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 40px 0;
+}
+
+.hero5 {
+  padding: 2.5rem 1.5rem;
+  background-color: #181a1c;
+}
+
+.hero5 h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 2.5em 1.5rem;
+}
+.rilis-baru {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-container {
+  padding: 2.5rem 3.4rem;
+  display: flex;
+  color: #c1c2c4;
+  justify-content: space-between;
+  border-top: 1px solid #c1c2c4;
+}
+
+.footer-content p {
+  font-size: 1rem;
+  list-style: none;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+.footer-content2 h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.2px;
+  line-height: 140%;
+}
+
+.footer-content2 a {
+  display: none;
+}
+
+.list {
+  display: flex;
+  text-align: left;
+  font-size: 1rem;
+  list-style: none;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  gap: 13px;
+}
+.list2 {
+  font-size: 1rem;
+  list-style: none;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+
+@media screen and (max-width: 768px) {
+  .header {
+    padding: 10px 20px;
+  }
+  .nav-left {
+    gap: 1rem;
+  }
+  .nav-left a {
+    font-size: 0.6rem;
+  }
+  .nav-right {
+    gap: 0.25rem;
+  }
+
+  .nav-right img {
+    width: 20px;
+    height: auto;
+  }
+  img.arrow-down {
+    width: 8px;
+    height: auto;
+  }
+
+  .nav-left .chill {
+    display: none;
+  }
+  .logo .movie {
+    width: 20px;
+    height: 18px;
+  }
+
+  .hero-content {
+    padding: 67px 20px 40px 20px;
+  }
+  .hero-content h1 {
+    font-size: 1rem;
+  }
+  .hero-content p {
+    width: 100%;
+    font-size: 0.5rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+
+  .button {
+    font-size: 0.5rem;
+    padding: 4px 12px;
+  }
+  .secondary img {
+    width: 12px;
+    height: 12px;
+  }
+  .disabled {
+    padding: 5px 4px;
+  }
+  .sound {
+    padding: 0.2em;
+  }
+  .sound img {
+    width: 12px;
+    height: 12px;
+  }
+
+  .hero2,
+  .hero3,
+  .hero4,
+  .hero5 {
+    padding: 0.5rem 2rem;
+  }
+
+  .hero2 h3,
+  .hero3 h3,
+  .hero4 h3,
+  .hero5 h3 {
+    font-size: 1rem;
+  }
+  .hero2 p {
+    font-size: 0.8rem;
+  }
+  .film-row,
+  .Film-trending,
+  .movie-today,
+  .rilis-baru {
+    overflow-x: auto;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1.5rem;
+    gap: 1.5rem;
+  }
+  .footer-content2 a {
+    display: inline;
+  }
+  .footer-content2 {
+    display: flex;
+    justify-content: space-between;
+  }
+  .list,
+  .list2 {
+    display: none;
+  }
+}
+
+.box {
+  width: 100%;
+  background: transparent;
+  border: 2px solid #e7e3fcad;
+  border-radius: 40px;
+  padding: 7px 10px;
+  margin: 10px 0;
+}
+.box-submit {
+  background-color: #3d4142;
+  width: 100%;
+  border: 2px solid #e7e3fcad;
+  border-radius: 40px;
+  padding: 7px 10px;
+  margin: 10px 0;
 }
